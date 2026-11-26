@@ -1,5 +1,7 @@
 # Digital Twin für das Servicegeschäft: Plattformauswahl per Nutzwertanalyse
 
+**Webseite mit Prototyp zum Ausprobieren:** https://tbayrem.github.io/digital-twin-plattformauswahl/
+
 Fallstudie im Modul *IT-Management zur Software-Auswahl* (M.Sc. Wirtschaftsinformatik, Hochschule Worms, 2024), bearbeitet im Team von Maik Wolfmüller, Ismail Cadi und Bayrem Trabelsi. Das Unternehmen (CoffeeBean Company) ist ein fiktiver Lehrfall.
 
 ## Inhalt
